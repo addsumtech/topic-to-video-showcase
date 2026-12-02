@@ -63,9 +63,13 @@ FILMS = [
     dict(cat='explainer', how='director', id='sky-blue-sunset', lang='zh',
          title=('Why the sky is blue and sunsets are red', '天空为什么是蓝的，晚霞为什么是红的'),
          kind=('Explainer', '科普讲解'),
-         note=('Rayleigh scattering sends short wavelengths across the whole sky; why the sky is not violet; and why the '
-               'long, slanting path of evening light leaves only orange and red.',
-               '瑞利散射把短波长的光撒满整片天空；天为什么不是紫色；傍晚的阳光斜穿过长得多的大气，最后只剩下橙光和红光。')),
+         note=('Rayleigh scattering sends short wavelengths across the whole sky, blue about six times more than red; why '
+               'the sky is not violet; and why the long, slanting path of evening light leaves only orange and red. Every '
+               'sky on screen is computed from the physics the film explains: Rayleigh scattering by wavelength (1/λ⁴) '
+               'over the length of the air path.',
+               '瑞利散射把短波长的光撒满整片天空，蓝光被散射的程度约是红光的六倍；天为什么不是紫色；傍晚的阳光斜穿过厚得多的'
+               '大气，最后只剩下橙光和红光。画面里的每一片天空都按片中讲的物理算出来：按波长计算的瑞利散射（1/λ⁴），'
+               '乘上阳光穿过的空气路径。')),
     dict(cat='explainer', how='director', id='camera-lens', lang='en',
          title=('How a lens makes a sharp image', '镜头怎样拍出清晰的照片'),
          kind=('Explainer', '科普讲解'),
@@ -125,12 +129,13 @@ FILMS = [
          title=('WorkBuddy in 30 seconds', 'WorkBuddy 30 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
          note=('A 30-second promo told in type and music, with no voice-over. It stays inside WorkBuddy’s real desktop '
-               'app, from its official screenshots: one typed sentence comes back as a finished research package (a '
-               'dashboard, a spreadsheet, a report), several tasks run at once, and a daily AI news briefing runs on a '
-               'schedule. The task and files on screen are the docs’ own demo. Unofficial, not affiliated with Tencent.',
-               '一部 30 秒宣传短片，只有文字和配乐，没有旁白。全片都在 WorkBuddy 真实的桌面端界面里（依据官方截图）：'
-               '打出一句话，交回一整套做好的调研成果——仪表盘、表格、报告；多个任务同时跑；每天定时生成 AI 新闻简报。'
-               '屏幕上的任务和文件是官方文档自带的示例。非官方作品，与腾讯无关。')),
+               'app, from its official screenshots, with a 3D model of the app’s own companion perched on the input box: '
+               'one typed sentence comes back as finished files (a dashboard, a spreadsheet, a report), several tasks '
+               'run at once, and a daily AI news briefing runs on a schedule. The task and files on screen are the docs’ '
+               'own demo. Unofficial, not affiliated with Tencent.',
+               '一部 30 秒宣传短片，只有文字和配乐，没有旁白。全片都在 WorkBuddy 真实的桌面端界面里（依据官方截图），'
+               '应用自带的小助手做成 3D 模型，坐在输入框上：打出一句话，交回做好的文件——仪表盘、表格、报告；'
+               '多个任务同时跑；每天定时生成 AI 新闻简报。屏幕上的任务和文件是官方文档自带的示例。非官方作品，与腾讯无关。')),
     dict(cat='product', how='director', id='workbuddy-promo', lang='en',
          title=('WorkBuddy launch film', 'WorkBuddy 发布短片'),
          kind=('Product launch', '产品发布'),
