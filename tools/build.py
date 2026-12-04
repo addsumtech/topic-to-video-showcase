@@ -100,6 +100,22 @@ FILMS = [
          note=('Sound as squeezed and stretched air, the flipped wave that cancels it, the two microphones in an '
                'earbud and the tiny window of time they have to work in.',
                '声音是被挤压又拉开的空气；反相的波把它抵消；耳机里的两只麦克风，以及它们只有极短的时间窗口。')),
+    dict(cat='tutorial', how='director', id='claude-getting-started', lang='en',
+         title=('Getting started with Claude and Claude Code', 'Claude 与 Claude Code 上手讲解'),
+         kind=('Getting-started guide', '上手讲解'),
+         note=('It opens on the copy-paste loop of coding with a chat, then shows the two ways to use Claude. The app: '
+               'add files with the + button or by dragging them in, keep material and instructions in a Project, ask '
+               'for a dashboard you can filter by month and get it as an Artifact beside the chat, search the web. '
+               'Claude Code: it works inside your project, gathering context, acting and checking the result. Install '
+               'it with one line, type claude, ask what the project does, have it fix a bug and approve the change, '
+               'then three habits: a CLAUDE.md file, specific requests, and checking the work with plan mode, '
+               'rewind and tests. The app screens and every terminal session are real, captured in a demo project. '
+               'An independent explainer, not made by Anthropic.',
+               '片子从用聊天写代码时「复制、粘贴、运行、报错」的循环讲起，再分别介绍 Claude 的两种用法。App：用 + 号或拖拽添加文件，'
+               '把常用资料和指令放进 Project，让它做一个能按月份筛选的仪表盘，结果以 Artifact 的形式出现在对话旁边，还能联网搜索。'
+               'Claude Code：它在你的项目里工作，收集上下文、动手、再检查结果。一行命令安装，输入 claude，先问它这个项目是做什么的，'
+               '再让它修一个 bug、由你确认改动；最后是三个习惯：写 CLAUDE.md、把要求说具体、用计划模式、回退和测试检查它的工作。'
+               '片中的 App 界面和每一段终端会话都是真实的，在一个演示项目里录制。这是一部独立制作的讲解片，并非 Anthropic 出品。')),
     dict(cat='tutorial', how='director_rec', id='numbers-chart-tutorial', lang='en',
          title=('Make a chart in Numbers', '在 Numbers 里做一张图表'),
          kind=('Software tutorial', '软件操作教程'),
