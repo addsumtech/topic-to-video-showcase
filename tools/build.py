@@ -141,6 +141,27 @@ FILMS = [
                '跳出来，每个 Bot 在云端电脑上有自己的屏幕；笔记本合上了，工作还在继续；做好的董事会演示稿回到真实的早上 '
                '7:58 聊天里，等你点头。成员列表、聊天和欢迎页是官方截图；Bot 屏幕上的邮件、日历和报销单是示例内容。'
                '独立作品，与 xAI 无关。')),
+    dict(cat='product', how='director', id='slide-maker-promo-45s', lang='en', voice=False,
+         title=('slide-maker in 45 seconds', 'slide-maker 45 秒宣传片'),
+         kind=('Product promo', '产品宣传片'),
+         note=('A 45-second promo told in type and music, with no voice-over, made entirely from one real slide-maker '
+               'run: the request typed in Claude Code, the plain notes it started from, the story arcs it weighed, the '
+               'outline and the design, the finished eight-slide lesson, and the real findings of its independent '
+               'reviewer and blind reader, fixed before hand-off. The deck is an editable PowerPoint.',
+               '一部 45 秒宣传短片，只有文字和配乐，没有旁白，全部取材于 slide-maker 的一次真实运行：在 Claude Code 里'
+               '打出的请求、作为起点的普通笔记、它权衡过的几个叙事方案、大纲和设计、做好的 8 页课件，以及独立评审和盲读'
+               '找出的真实问题，交付前都已修正。做出来的是可编辑的 PowerPoint。')),
+    dict(cat='product', how='director', id='excalidraw-promo-45s', lang='en', voice=False,
+         title=('Excalidraw in 45 seconds', 'Excalidraw 45 秒宣传片'),
+         kind=('Product promo', '产品宣传片'),
+         note=('A 45-second promo told in type and music, with no voice-over. One diagram is drawn live in the real '
+               'excalidraw.com editor: sketched shapes, arrows that follow a dragged box, a flowchart from the keyboard. '
+               'The real npm component then draws two collaborators, the scene becomes its real AES-GCM ciphertext as '
+               '"what the server stores", and the editor ends up inside a demo docs app. Unofficial, not affiliated '
+               'with Excalidraw.',
+               '一部 45 秒宣传短片，只有文字和配乐，没有旁白。一张图在真实的 excalidraw.com 编辑器里现场画出：手绘风格的'
+               '图形、跟着被拖动方框走的箭头、用键盘画出的流程图。随后真实的 npm 组件画出两位协作者，整个场景变成它真实的 '
+               'AES-GCM 密文，也就是"服务器存的东西"，最后编辑器嵌进一个示例文档应用里。非官方作品，与 Excalidraw 无关。')),
     dict(cat='product', how='director', id='workbuddy-promo-30s', lang='en', voice=False,
          title=('WorkBuddy in 30 seconds', 'WorkBuddy 30 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
