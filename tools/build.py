@@ -141,6 +141,17 @@ FILMS = [
                '跳出来，每个 Bot 在云端电脑上有自己的屏幕；笔记本合上了，工作还在继续；做好的董事会演示稿回到真实的早上 '
                '7:58 聊天里，等你点头。成员列表、聊天和欢迎页是官方截图；Bot 屏幕上的邮件、日历和报销单是示例内容。'
                '独立作品，与 xAI 无关。')),
+    dict(cat='product', how='director', id='meta-muse-promo-52s', lang='en', voice=False,
+         title=('Meta Muse in 52 seconds', 'Meta Muse 52 秒宣传片'),
+         kind=('Product promo', '产品宣传片'),
+         note=('A 52-second promo told in type and music, with no voice-over, made from Meta\'s own published material: '
+               'the launch post, the muse.ai pages and the official launch video. A request about school emails becomes a '
+               'shopping list; the screen goes dark when the app closes and Muse\'s status keeps working; Meta\'s approval '
+               'card asks before the order, and the tap on Allow turns the frame blue on the music\'s hit. Unofficial, '
+               'not made by or affiliated with Meta.',
+               '一部 52 秒宣传短片，只有文字和配乐，没有旁白，取材于 Meta 自己公开的材料：发布文章、muse.ai 页面和官方发布'
+               '视频。一句关于学校邮件的请求变成一张购物清单；关掉 App 后画面变暗，Muse 的状态仍在工作；下单前 Meta 的确认卡'
+               '先征求同意，点下 Allow 的一刻，画面随音乐的重拍变成蓝色。非官方作品，与 Meta 无关。')),
     dict(cat='product', how='director', id='slide-maker-promo-45s', lang='en', voice=False,
          title=('slide-maker in 45 seconds', 'slide-maker 45 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
