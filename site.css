@@ -79,6 +79,7 @@ h1 { margin: 0 0 18px; max-width: 14em; font-size: clamp(36px, 5.4vw, 68px); lin
 .copy { flex: none; font: inherit; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 6px; border: 0;
   background: var(--ink); color: var(--table); cursor: pointer; }
 footer { padding-top: 48px; padding-bottom: 48px; color: var(--mute); font-size: 14px; }
+footer .stats { margin-top: 6px; font-variant-numeric: lining-nums tabular-nums; }
 
 .player { width: min(1200px, 94vw); max-height: 94vh; padding: 0; border: 0; border-radius: 8px; background: #0d0f12; color: #eef1f4; overflow: auto; }
 .player::backdrop { background: rgb(10 12 15 / .82); }

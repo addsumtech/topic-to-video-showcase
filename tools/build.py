@@ -21,6 +21,19 @@ FILMS = [
     # kind and note. Notes state only what the film shows. Within a category, newest work first.
     # voice: False for a film with no voice-over (type and music only); every other film is narrated (measured
     # 2026-11-24 by transcribing each film's audio). Shown as a tag on its card.
+    dict(cat='explainer', how='director', id='earth-interior', lang='zh',
+         title=('How do we know what is inside the Earth?', '没人去过地心，我们怎么知道地球内部长什么样？'),
+         kind=('Explainer', '科普讲解'),
+         note=('The deepest hole ever drilled, on the Kola Peninsula, reached 12,262 m in 1989: less than two thousandths '
+               'of the Earth’s 6,371 km radius. Earthquake waves go where no one can. S waves never arrive beyond about '
+               '104° from a quake, so the outer core is liquid; P waves bend in the core and leave a ring between 104° '
+               'and 140°; waves found inside that ring after the 1929 New Zealand earthquake led Inge Lehmann to the '
+               'solid inner core in 1936. Every ray on screen is computed through a standard Earth model (PREM); the '
+               'borehole cap, the seismograph and Lehmann’s 1932 portrait are real photographs.',
+               '人类钻得最深的洞在科拉半岛，1989 年钻到 12262 米，还不到地球半径 6371 公里的千分之二。地震波能去人去不了的地方：'
+               '离震中约 104° 以外收不到横波，说明外核是液体；纵波在地核里拐弯，在 104° 到 140° 之间留下一圈收不到纵波的环；'
+               '1929 年新西兰大地震后，这个环里居然收到了波，莱曼在 1936 年由此推出了固态的内核。画面里每一条波的路线都是按'
+               '标准地球模型（PREM）算出来的；钻孔井口、地震仪和莱曼 1932 年的照片都是真实照片。')),
     dict(cat='explainer', how='director3d', id='titanic-sinking', lang='en',
          title=('Why the Titanic took 2 hours 40 minutes to sink', '泰坦尼克号为什么用了 2 小时 40 分钟才沉没'),
          kind=('Explainer', '科普讲解'),
@@ -267,6 +280,7 @@ T = {
         make_h='Make one', make_p='Install the skill in Claude Code, then ask it for a video about your topic.',
         copy='Copy', copied='Copied',
         foot='Every film here was made with topic-to-video. Product names belong to their owners.',
+        pv='Visits', uv='Visitors',
     ),
     'zh': dict(
         htmllang='zh-CN', path='/cn/', other='/', other_label='English',
@@ -294,6 +308,7 @@ T = {
         make_h='自己做一部', make_p='把这个 skill 装进 Claude Code，然后告诉它你想讲的主题。',
         copy='复制', copied='已复制',
         foot='本页影片均由 topic-to-video 制作。产品名称归各自所有者。',
+        pv='总访问量', uv='访客数',
     ),
 }
 
@@ -400,7 +415,8 @@ def page(lang: str, lengths: dict) -> str:
     <div class="cmd"><code>{e(INSTALL)}</code><button type="button" class="copy" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div>
   </section>
 </main>
-<footer class="wrap"><p>{e(t["foot"])} <a href="{REPO}">GitHub</a> · MIT</p></footer>
+<footer class="wrap"><p>{e(t["foot"])} <a href="{REPO}">GitHub</a> · MIT</p>
+<p class="stats"><span id="busuanzi_container_site_pv" style="display:none">{e(t["pv"])} <span id="busuanzi_value_site_pv"></span></span><span id="busuanzi_container_site_uv" style="display:none"> · {e(t["uv"])} <span id="busuanzi_value_site_uv"></span></span></p></footer>
 <dialog class="player" aria-labelledby="player-title">
   <div class="screen"><video controls playsinline preload="none"></video></div>
   <div class="caption"><h2 id="player-title"></h2><p></p>
@@ -408,6 +424,7 @@ def page(lang: str, lengths: dict) -> str:
 </dialog>
 <script>window.FILMS = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{up}site.js"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
 '''
