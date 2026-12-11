@@ -142,6 +142,19 @@ FILMS = [
                '把它拖到表格旁边，点「格式」，换图表样式，加标题；再改一个数字，图表跟着长高。片中每一次点击和每一个按键，'
                '都是在真实的 Numbers 里一步步操作并录下来的，再按旁白剪辑：每次点击落在说到它的那个词上，按键提示标出 Shift 和'
                '回车，点击和打字有声音，字幕放在表格自己的空白画布上。片尾列出五个步骤。咖啡馆的数字是示例数据。')),
+    dict(cat='product', how='director', id='gemini-4-models', lang='en',
+         title=('Gemini 4: which one is yours?', 'Gemini 4：哪一款适合你？'),
+         kind=('Product explainer', '产品讲解片'),
+         note=('A two-minute narrated product film about Google\'s Gemini 4 models, Carbon, Neon, Hydrogen and Live, '
+               'told the way a first-time user needs it: why there are four, how deep each one thinks, and which job each '
+               'is for. Every model card, price and setting is a real Google AI Studio screen captured on a free account, '
+               'and Hydrogen answers a real prompt on screen at its real speed; every figure is Google\'s own, from its '
+               'announcements and changelog as of 11 December 2026. No music under the voice. Independent explainer, not '
+               'made by or affiliated with Google.',
+               '一部两分钟的带旁白产品讲解片，讲 Google 的 Gemini 4 系列：Carbon、Neon、Hydrogen 和 Live。按第一次用的人需要的'
+               '顺序讲：为什么有四款、每一款想得多深、各适合什么任务。片中每张模型卡、每个价格和设置都是在免费账户的 Google AI '
+               'Studio 里截取的真实界面，Hydrogen 按真实速度回答了一个真实问题；所有数字都来自 Google 截至 2026 年 12 月 11 日'
+               '的发布文章和更新日志。旁白下不放音乐。独立讲解作品，非 Google 制作，与 Google 无关。')),
     dict(cat='product', how='director', id='grok-bot-promo-38s', lang='en', voice=False,
          title=('Grok Bot in 38 seconds', 'Grok Bot 38 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
