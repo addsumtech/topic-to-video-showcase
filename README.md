@@ -1,6 +1,6 @@
-# video.addsum.top: topic-to-video films
+# video.addsumtech.com: topic-to-video films
 
-The showcase site for [topic-to-video](https://github.com/addsumtech/topic-to-video), served by GitHub Pages at <https://video.addsum.top> (Chinese at `/cn/`).
+The showcase site for [topic-to-video](https://github.com/addsumtech/topic-to-video), served by GitHub Pages at <https://video.addsumtech.com> (Chinese at `/cn/`).
 
 It shows twenty-three films the skill made, in three sections:
 
