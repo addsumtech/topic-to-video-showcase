@@ -252,22 +252,15 @@ FILMS = [
                '屏幕上的岗位和简历是示例内容。')),
 ]
 
-ZH_NUM = '零一二三四五六七八九十'
-
-
-def zh_count(n: int) -> str:
-    return ZH_NUM[n] if n <= 10 else ('十' + ZH_NUM[n - 10] if n < 20 else str(n))
-
-
 T = {
     'en': dict(
         htmllang='en', path='/', other='/cn/', other_label='中文',
-        title='topic-to-video films',
-        desc=f'{len(FILMS)} short films made by topic-to-video, an AI skill that turns a topic into a narrated video.',
+        title='topic-to-video | Explainers, tutorials and product films',
+        desc=f'Watch {len(FILMS)} films made with topic-to-video, an open-source AI skill by Addsum. Explore science explainers, software tutorials and product demos.',
         h1='Films made from a single request',
-        lede=('Each film began as one request in a chat. topic-to-video researched the subject, wrote the script and '
-              'voiced it (where the film is narrated), designed every shot and rendered the video. No frame was '
-              'animated by hand.'),
+        lede=(f'All {len(FILMS)} films began with a single request in a chat. Addsum’s open-source AI skill '
+              'topic-to-video researched each topic, wrote the script, designed the shots and rendered the film. '
+              'For narrated films, it also recorded the voice-over.'),
         how_h='How they are made',
         how=[('Director', 'The default: research and script first, the voice recorded before any picture, one look '
                           'chosen for the whole film, built sequence by sequence as web pages captured in headless '
@@ -297,10 +290,11 @@ T = {
     ),
     'zh': dict(
         htmllang='zh-CN', path='/cn/', other='/', other_label='English',
-        title='topic-to-video 影片集',
-        desc=f'topic-to-video 做的{zh_count(len(FILMS))}部短片。它是一个把任意主题做成配音讲解视频的 AI skill。',
+        title='topic-to-video 影片集｜科普讲解、软件教程与产品演示',
+        desc=f'这里收录了用增和科技开源的 AI 技能 topic-to-video 制作的 {len(FILMS)} 部短片，涵盖科普讲解、软件操作教程和产品演示。每部片都附有制作说明。',
         h1='一句话请求做成的影片',
-        lede='每部片都从聊天里的一句请求开始。topic-to-video 查资料、写稿、配音（有旁白的片子）、设计每个镜头并渲染成片，没有一帧是手工做动画。',
+        lede=(f'这 {len(FILMS)} 部短片都从聊天里的一句请求开始。增和科技开源的 AI 技能 topic-to-video '
+              '负责查资料、写脚本、设计镜头和渲染成片。需要旁白时，它也负责配音。'),
         how_h='怎么做出来的',
         how=[('导演式', '默认方式：先查资料、写稿，先录好配音再做画面，整部片选定一种视觉风格，按段落逐段搭建成网页、在无头 Chrome '
                         '里逐帧截取；题材需要时用 Blender 渲染真实 3D。'),
@@ -380,6 +374,22 @@ def page(lang: str, lengths: dict) -> str:
 
     data = {f['id']: dict(title=film_title(f), note=f['note'][i], src=up + ver(f'films/{f["id"]}.mp4'),
                           poster=up + ver(f'posters/{f["id"]}.jpg')) for f in FILMS}
+    url = SITE + t['path']
+    collection = {
+        '@context': 'https://schema.org', '@type': 'CollectionPage',
+        'url': url, 'name': t['title'], 'description': t['desc'], 'inLanguage': t['htmllang'],
+        'publisher': {'@type': 'Organization', '@id': 'https://addsumtech.com/#org',
+                      'name': 'Addsum', 'alternateName': '增和科技', 'url': 'https://addsumtech.com/'},
+        'about': {'@type': 'SoftwareApplication', '@id': 'https://addsumtech.com/#topic-to-video',
+                  'name': 'topic-to-video', 'url': REPO},
+        'mainEntity': {
+            '@type': 'ItemList', 'numberOfItems': len(FILMS),
+            'itemListElement': [
+                {'@type': 'ListItem', 'position': n, 'name': film_title(f), 'url': url + '#' + f['id']}
+                for n, f in enumerate(FILMS, 1)
+            ],
+        },
+    }
 
     return f'''<!doctype html>
 <html lang="{t["htmllang"]}">
@@ -388,14 +398,17 @@ def page(lang: str, lengths: dict) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["title"])}</title>
 <meta name="description" content="{e(t["desc"])}">
-<link rel="canonical" href="{SITE}{t["path"]}">
+<link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{SITE}/">
 <link rel="alternate" hreflang="zh-CN" href="{SITE}/cn/">
+<link rel="alternate" hreflang="x-default" href="{SITE}/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{url}">
 <meta property="og:title" content="{e(t["title"])}">
 <meta property="og:description" content="{e(t["desc"])}">
 <meta property="og:image" content="{SITE}/{ver(f'posters/{FILMS[0]["id"]}.jpg')}">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json.dumps(collection, ensure_ascii=False).replace('<', r'\u003c')}</script>
 <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
