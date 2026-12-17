@@ -286,7 +286,7 @@ T = {
         make_h='Make one', make_p='Install the skill in Claude Code, then ask it for a video about your topic.',
         copy='Copy', copied='Copied',
         foot='Every film here was made with topic-to-video. Product names belong to their owners.',
-        pv='Visits', uv='Visitors',
+        stats='We count visits, views, video starts and completions, and install command copies. We use no analytics cookies and collect no clipboard text.',
     ),
     'zh': dict(
         htmllang='zh-CN', path='/cn/', other='/', other_label='English',
@@ -315,7 +315,7 @@ T = {
         make_h='自己做一部', make_p='把这个 skill 装进 Claude Code，然后告诉它你想讲的主题。',
         copy='复制', copied='已复制',
         foot='本页影片均由 topic-to-video 制作。产品名称归各自所有者。',
-        pv='总访问量', uv='访客数',
+        stats='本站统计访问、浏览、视频开播与播完、安装命令复制次数，不使用统计 Cookie，不收集复制的内容。',
     ),
 }
 
@@ -443,7 +443,7 @@ def page(lang: str, lengths: dict) -> str:
   </section>
 </main>
 <footer class="wrap"><p>{e(t["foot"])} <a href="{REPO}">GitHub</a> · MIT</p>
-<p class="stats"><span id="busuanzi_container_site_pv" style="display:none">{e(t["pv"])} <span id="busuanzi_value_site_pv"></span></span><span id="busuanzi_container_site_uv" style="display:none"> · {e(t["uv"])} <span id="busuanzi_value_site_uv"></span></span></p></footer>
+<p class="stats">{e(t["stats"])}</p></footer>
 <dialog class="player" aria-labelledby="player-title">
   <div class="screen"><video controls playsinline preload="none"></video></div>
   <div class="caption"><h2 id="player-title"></h2><p></p>
@@ -451,7 +451,6 @@ def page(lang: str, lengths: dict) -> str:
 </dialog>
 <script>window.FILMS = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{up}site.js"></script>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
 '''

@@ -16,6 +16,6 @@ The WorkBuddy, Grok Bot, Claude, Excalidraw, Meta Muse and Gemini 4 films are in
 
 ## Usage analytics
 
-Both generated pages load `/analytics.js`. Google Analytics starts only on the production host after the visitor opts in. `video_start` records playback once per viewing, `video_complete` records an ended playback and `install_copy` records a successful copy without its text. Opening the player or resuming a paused film does not count as another start.
+The site sends event names to Addsum’s aggregate counter only on the production host. It respects Global Privacy Control, Do Not Track and earlier refusals. It sends no page URL, referrer, text or visitor ID, and uses no analytics cookies. A per-tab timestamp lets the first page view after 30 minutes of inactivity count as a new visit. Without session storage, views still count but visits cannot be estimated. Visit counts do not measure unique visitors.
 
-Keep automatic page views off in the Google Analytics tag in Tag Manager. Verify that each page sends a single view after any tag change. The existing footer counter is separate from GA4.
+Both generated pages load `/analytics.js`. `video_start` records the start of playback, `video_complete` records an ended playback and `install_copy` records a successful copy. Opening the player or resuming a paused film does not count as another start.
