@@ -30,6 +30,7 @@
     var text = document.querySelector('.cmd code').textContent;
     var label = copy.textContent;
     navigator.clipboard.writeText(text).then(function () {
+      document.dispatchEvent(new Event('install-copied'));
       copy.textContent = copy.getAttribute('data-done');
       setTimeout(function () { copy.textContent = label; }, 1600);
     }).catch(function () {});
