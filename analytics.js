@@ -16,9 +16,25 @@
       if (active || name === 'page_view') sessionStorage.setItem(key, String(now));
       if (!active && name === 'page_view') name = 'visit';
     } catch {}
-    fetch('https://bookatlas.addsumtech.com/_count', {
-      method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true, body: name,
+    const send = body => fetch('https://bookatlas.addsumtech.com/_count', {
+      method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true, body,
     }).catch(() => {});
+    if (!['visit', 'organic_visit', 'page_view'].includes(name)) return send(name);
+    // Only a local calendar date. No identifier is sent or shared between sites.
+    const record = () => {
+      let body = name;
+      try {
+        const day = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
+        const key = 'addsum.browserDay';
+        if (localStorage.getItem(key) !== day) {
+          localStorage.setItem(key, day);
+          body = 'daily_' + name;
+        }
+      } catch {}
+      return send(body);
+    };
+    if (navigator.locks) navigator.locks.request('addsum.browserDay', record).catch(record);
+    else record();
   }
 
   count('page_view');

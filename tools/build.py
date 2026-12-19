@@ -286,7 +286,7 @@ T = {
         make_h='Make one', make_p='Install the skill in Claude Code, then ask it for a video about your topic.',
         copy='Copy', copied='Copied',
         foot='Every film here was made with topic-to-video. Product names belong to their owners.',
-        stats='We count visits, views, video starts and completions, and install command copies. We use no analytics cookies and collect no clipboard text.',
+        stats='We store the last visit date locally to count daily browsers. We count visits, views, video starts and completions, and install command copies. We use no analytics cookies and collect no clipboard text.',
     ),
     'zh': dict(
         htmllang='zh-CN', path='/cn/', other='/', other_label='English',
@@ -315,7 +315,7 @@ T = {
         make_h='自己做一部', make_p='把这个 skill 装进 Claude Code，然后告诉它你想讲的主题。',
         copy='复制', copied='已复制',
         foot='本页影片均由 topic-to-video 制作。产品名称归各自所有者。',
-        stats='本站统计访问、浏览、视频开播与播完、安装命令复制次数，不使用统计 Cookie，不收集复制的内容。',
+        stats='浏览器在本地保存上次访问日期，用于统计每日去重浏览器数。本站统计访问、浏览、视频开播与播完、安装命令复制次数，不使用统计 Cookie，不收集复制的内容。',
     ),
 }
 
