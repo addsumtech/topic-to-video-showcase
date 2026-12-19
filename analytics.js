@@ -31,7 +31,8 @@
           body = 'daily_' + name;
         }
       } catch {}
-      return send(body);
+      const automated = navigator.webdriver === true || /bot\b|crawler|spider|headlesschrome|lighthouse|pagespeed insights/i.test(navigator.userAgent);
+      return send((automated ? 'auto_' : 'ok_') + body);
     };
     if (navigator.locks) navigator.locks.request('addsum.browserDay', record).catch(record);
     else record();
