@@ -21,6 +21,19 @@ FILMS = [
     # kind and note. Notes state only what the film shows. Within a category, newest work first.
     # voice: False for a film with no voice-over (type and music only); every other film is narrated (measured
     # 2026-11-24 by transcribing each film's audio). Shown as a tag on its card.
+    dict(cat='explainer', how='director3d', id='heartbeat-sound', lang='en',
+         title=('What your heartbeat sound really is', '你的心跳声到底是什么声音'),
+         kind=('Explainer', '科普讲解'),
+         note=('In 1816 René Laennec rolled up some paper, held it to a young woman’s chest and heard a heart more clearly '
+               'than he ever had. He thought the sound was muscle. The film rides through one heartbeat, slowed about a '
+               'hundred times, to show what it is: blood that starts to run back, stopped short by the valves. On the left '
+               'side that is first the mitral valve (lub), then the aortic (dub). The heart is a Blender scene built '
+               'on the Human Reference Atlas model (CC BY 4.0, reworked for the film); the heart sounds are cut from a real '
+               'recording.',
+               '1816 年，雷奈克卷起几张纸，一头贴在一位年轻女子的胸口，听到了比以往都清楚的心跳。他以为那是肌肉的声音。'
+               '影片把一次心跳放慢约一百倍，带你穿过心脏看它到底是什么：正要倒流的血被瓣膜猛地拦住；在左心，先是二尖瓣（“扑”），'
+               '再是主动脉瓣（“通”）。心脏是在 Blender 里做的，以 Human Reference Atlas 的心脏模型为基础'
+               '（CC BY 4.0，为本片修改过）；心跳声剪自一段真实录音。')),
     dict(cat='explainer', how='director', id='earth-interior', lang='zh',
          title=('How do we know what is inside the Earth?', '没人去过地心，我们怎么知道地球内部长什么样？'),
          kind=('Explainer', '科普讲解'),
