@@ -21,6 +21,23 @@ FILMS = [
     # kind and note. Notes state only what the film shows. Within a category, newest work first.
     # voice: False for a film with no voice-over (type and music only); every other film is narrated (measured
     # 2026-11-24 by transcribing each film's audio). Shown as a tag on its card.
+    dict(cat='explainer', how='director', id='ai-adds-like-a-clock', lang='en',
+         title=('The AI that adds like a clock', '像时钟一样做加法的 AI'),
+         kind=('Explainer', '科普讲解'),
+         note=('Ask Claude how it added 36 and 59 and it says it carried the one; its makers looked inside and saw something '
+               'else. So the film opens an older AI, GPT-J, on a laptop. It answers 105, ten too many, but the next four '
+               'numbers on its list end in 5 too: it had the last digit. Two researchers at MIT had found something like '
+               'a clock inside it, a dial with ten hours where the numbers sit. The film puts that to the test: '
+               'everything stored at the first number is taken out, only a copy of the dials goes in, and the dials are '
+               'turned. The last digit followed in 472 of 500 tries, with scrambled dials in 25. The numbers on screen come '
+               'from our own run of GPT-J and the two papers credited at the end. Independent, not affiliated with '
+               'Anthropic.',
+               '问 Claude 36 加 59 是怎么算的，它说自己进了一位；可开发它的人看进内部，看到的不是这样。于是影片在一台笔记本电脑上'
+               '打开一个老一些的 AI：GPT-J。它答 105，多了 10，但它列表里接下来的四个数也都以 5 结尾：个位它是有的。'
+               '麻省理工学院的两位研究者在它里面发现了类似时钟的东西：数字排在一个只有十个钟点的表盘上。影片动手验证：'
+               '把它在第一个数上存的内容全部拿掉，只放进复制的表盘，再转动表盘。500 次里有 472 次，答案的个位跟着变；'
+               '换成打乱的表盘，只有 25 次。画面里的数字来自我们自己运行 GPT-J 的结果，以及片尾注明的两篇论文。'
+               '独立制作，与 Anthropic 无关。')),
     dict(cat='explainer', how='director3d', id='heartbeat-sound', lang='en',
          title=('What your heartbeat sound really is', '你的心跳声到底是什么声音'),
          kind=('Explainer', '科普讲解'),
