@@ -208,16 +208,19 @@ FILMS = [
                '一部 52 秒宣传短片，只有文字和配乐，没有旁白，取材于 Meta 自己公开的材料：发布文章、muse.ai 页面和官方发布'
                '视频。一句关于学校邮件的请求变成一张购物清单；关掉 App 后画面变暗，Muse 的状态仍在工作；下单前 Meta 的确认卡'
                '先征求同意，点下 Allow 的一刻，画面随音乐的重拍变成蓝色。非官方作品，与 Meta 无关。')),
+    # the id keeps its old "45s": the skill repo's README links to it
     dict(cat='product', how='director', id='slide-maker-promo-45s', lang='en', voice=False,
-         title=('slide-maker in 45 seconds', 'slide-maker 45 秒宣传片'),
+         title=('slide-maker in 46 seconds', 'slide-maker 46 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
-         note=('A 45-second promo told in type and music, with no voice-over, made entirely from one real slide-maker '
-               'run: the request typed in Claude Code, the plain notes it started from, the story arcs it weighed, the '
-               'outline and the design, the finished eight-slide lesson, and the real findings of its independent '
-               'reviewer and blind reader, fixed before hand-off. The deck is an editable PowerPoint.',
-               '一部 45 秒宣传短片，只有文字和配乐，没有旁白，全部取材于 slide-maker 的一次真实运行：在 Claude Code 里'
-               '打出的请求、作为起点的普通笔记、它权衡过的几个叙事方案、大纲和设计、做好的 8 页课件，以及独立评审和盲读'
-               '找出的真实问题，交付前都已修正。做出来的是可编辑的 PowerPoint。')),
+         note=('A 46-second promo told in type and music, with no voice-over, made from finished decks and real '
+               'slide-maker 7 runs. The parts of real covers move; a request is typed in Claude Code beside the two files '
+               'it names; the same words appear in four designs, and the one picked becomes eight pages. A fault its '
+               'independent reader found is marked and corrected, a title is retyped in PowerPoint, and one more sentence '
+               'closes the gates on slide 2. The deck is an editable PowerPoint.',
+               '一部 46 秒宣传短片，只有文字和配乐，没有旁白，取材于 slide-maker 7 做好的 PPT 和真实运行。真实封面上的元素动'
+               '起来；在 Claude Code 里打出请求，旁边是它提到的两个文件；同样的文字做成四种设计，选中的一种做完 8 页。独立读者'
+               '找出的一处问题被圈出并改正，标题在 PowerPoint 里直接改，再说一句话，第 2 页的闸门就关上。做出来的是可编辑的 '
+               'PowerPoint。')),
     dict(cat='product', how='director', id='excalidraw-promo-45s', lang='en', voice=False,
          title=('Excalidraw in 45 seconds', 'Excalidraw 45 秒宣传片'),
          kind=('Product promo', '产品宣传片'),
