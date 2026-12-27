@@ -21,6 +21,20 @@ FILMS = [
     # kind and note. Notes state only what the film shows. Within a category, newest work first.
     # voice: False for a film with no voice-over (type and music only); every other film is narrated (measured
     # 2026-11-24 by transcribing each film's audio). Shown as a tag on its card.
+    dict(cat='explainer', how='director3d', id='costco-hundred-dollars', lang='zh',
+         title=('Costco’s two dollars', '开市客的两块钱'),
+         kind=('Explainer', '科普讲解'),
+         note=('You spend a hundred dollars at Costco. How much does it keep? The film opens the annual report for fiscal 2026 '
+               'and lays an average hundred dollars of sales out as a hundred paving slabs on a warehouse floor: 88.91 is the '
+               'goods, 9.15 runs the shops, and 1.94 is left. How can that be enough? The answer is the card you show at the '
+               'door: membership fees come to another 1.99 for every hundred dollars sold, half of the operating profit. The '
+               'figures are taken or worked out from Costco’s annual report, and two of its pages are on screen. The '
+               'warehouse is a model made in Blender, with made-up goods; the two photographs show the real store in Neihu, '
+               'Taipei. Independent, not affiliated with Costco.',
+               '在开市客花一百美元，它能赚多少？影片翻开它 2026 财年的年报，把平均每一百美元的销售额铺成仓库地上的一百块地砖：'
+               '88.91 是货的成本，9.15 是开店的开销，剩下 1.94。只留这么一点怎么够？答案是你进门时亮的那张卡：'
+               '摊到每一百美元的销售额上，会员费又是 1.99，相当于营业利润的一半。数字取自开市客的年报或由它算出，其中两页原文就在画面里。'
+               '仓库是用 Blender 做的模型，里面的商品是虚构的；两张照片拍的是真实的台北内湖店。独立制作，与开市客无关。')),
     dict(cat='explainer', how='director', id='ai-adds-like-a-clock', lang='en',
          title=('The AI that adds like a clock', '像时钟一样做加法的 AI'),
          kind=('Explainer', '科普讲解'),
