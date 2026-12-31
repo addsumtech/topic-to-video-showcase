@@ -26,13 +26,40 @@
   dlg.addEventListener('close', function () { video.pause(); video.removeAttribute('src'); video.load(); });
 
   var copy = document.querySelector('.copy');
-  if (copy) copy.addEventListener('click', function () {
-    var text = document.querySelector('.cmd code').textContent;
-    var label = copy.textContent;
-    navigator.clipboard.writeText(text).then(function () {
-      document.dispatchEvent(new Event('install-copied'));
-      copy.textContent = copy.getAttribute('data-done');
-      setTimeout(function () { copy.textContent = label; }, 1600);
-    }).catch(function () {});
+  var code = document.querySelector('.cmd code');
+  var hint = document.querySelector('.copy-hint');
+  if (!copy || !code) return;
+  var label = copy.textContent, reset;
+  if (hint) code.addEventListener('copy', function () {
+    if (!hint.hidden && String(window.getSelection()) === code.textContent) hint.hidden = true;
+  });
+  copy.addEventListener('click', function () {
+    clearTimeout(reset);
+    copy.textContent = label;
+    copy.disabled = true;
+    if (hint) hint.hidden = true;
+    var settled = false;
+    var timeout = setTimeout(function () { finish(false); }, 2000);
+    function finish(ok) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeout);
+      copy.disabled = false;
+      if (ok) {
+        document.dispatchEvent(new Event('install-copied'));
+        copy.textContent = copy.getAttribute('data-done');
+        reset = setTimeout(function () { copy.textContent = label; }, 1600);
+      } else {
+        var selection = window.getSelection();
+        if (selection) selection.selectAllChildren(code);
+        if (hint) {
+          hint.hidden = false;
+          hint.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+        }
+      }
+    }
+    try {
+      navigator.clipboard.writeText(code.textContent).then(function () { finish(true); }, function () { finish(false); });
+    } catch (e) { finish(false); }
   });
 })();

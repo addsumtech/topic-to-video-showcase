@@ -75,7 +75,9 @@ h1 { margin: 0 0 18px; max-width: 14em; font-size: clamp(36px, 5.4vw, 68px); lin
 .make p { margin: 0 0 18px; color: var(--mute); }
 .cmd { display: flex; align-items: center; gap: 12px; max-width: 920px; background: var(--sheet); border: 1px solid var(--line);
   border-radius: 8px; padding: 12px 12px 12px 18px; }
-.cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace; }
+.cmd code { flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere;
+  -webkit-user-select: all; user-select: all; font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace; }
+.make .copy-hint { margin: 10px 0 0; scroll-margin-bottom: 14px; color: var(--ink); }
 .copy { flex: none; font: inherit; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 6px; border: 0;
   background: var(--ink); color: var(--table); cursor: pointer; }
 footer { padding-top: 48px; padding-bottom: 48px; color: var(--mute); font-size: 14px; }
@@ -99,7 +101,7 @@ footer .stats { margin-top: 6px; font-variant-numeric: lining-nums tabular-nums;
 @media (max-width: 560px) {
   .wrap { padding-left: 16px; padding-right: 16px; }
   .bar { flex-wrap: wrap; gap: 12px; }
-  .bar nav { margin-left: 0; width: 100%; gap: 16px; }
+  .bar nav { margin-left: 0; width: 100%; gap: 16px; flex-wrap: wrap; }
   .bar nav .gh { margin-left: auto; }
   .intro { padding-top: 28px; }
   .lede { font-size: 16px; }

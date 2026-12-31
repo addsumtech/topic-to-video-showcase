@@ -331,7 +331,7 @@ T = {
         voice_tag=('Voice-over', 'Music only'),
         play='Play', close='Close',
         make_h='Make one', make_p='Install the skill in Claude Code, then ask it for a video about your topic.',
-        copy='Copy', copied='Copied',
+        copy='Copy', copied='Copied', copy_failed='Couldn’t copy. Select the command or press and hold to copy.',
         foot='Every film here was made with topic-to-video. Product names belong to their owners.',
         stats='We store the last visit date locally to count daily browsers. We count visits, views, video starts and completions, and install command copies. We use no analytics cookies and collect no clipboard text.',
     ),
@@ -360,7 +360,7 @@ T = {
         voice_tag=('有声讲解', '纯配乐'),
         play='播放', close='关闭',
         make_h='自己做一部', make_p='把这个 skill 装进 Claude Code，然后告诉它你想讲的主题。',
-        copy='复制', copied='已复制',
+        copy='复制', copied='已复制', copy_failed='未能复制，请选中或长按命令复制。',
         foot='本页影片均由 topic-to-video 制作。产品名称归各自所有者。',
         stats='浏览器在本地保存上次访问日期，用于统计每日去重浏览器数。本站统计访问、浏览、视频开播与播完、安装命令复制次数，不使用统计 Cookie，不收集复制的内容。',
     ),
@@ -487,6 +487,7 @@ def page(lang: str, lengths: dict) -> str:
     <h2 id="make-h">{e(t["make_h"])}</h2>
     <p>{e(t["make_p"])}</p>
     <div class="cmd"><code>{e(INSTALL)}</code><button type="button" class="copy" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div>
+    <p class="copy-hint" role="status" hidden>{e(t["copy_failed"])}</p>
   </section>
 </main>
 <footer class="wrap"><p>{e(t["foot"])} <a href="{REPO}">GitHub</a> · MIT</p>
